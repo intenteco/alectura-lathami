@@ -1,0 +1,123 @@
+{
+  "projection": {
+    "active_harmonic_order": 12,
+    "bounds_max": [
+      0.1834699958562851,
+      0.6788700222969055,
+      0.2864699959754944
+    ],
+    "bounds_min": [
+      -0.1834699958562851,
+      0.0,
+      -0.18890999257564545
+    ],
+    "camera_aspect": 1.0,
+    "camera_distance": 1.2789592742919922,
+    "camera_fit_margin": 1.0800000429153442,
+    "camera_target": [
+      0.0,
+      0.33943501114845276,
+      0.04878000169992447
+    ],
+    "colors": "canonical-SurfaceReading",
+    "field_representation": "QuantizedMesh",
+    "holo_segment_count": 24,
+    "lighting": {
+      "ambient_intensity": 0.44999998807907104,
+      "clear_color": [
+        0.3400000035762787,
+        0.3400000035762787,
+        0.3400000035762787,
+        1.0
+      ],
+      "direct_intensity": 1.7999999523162842,
+      "environment_additive_fallback_rgb": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sun_direction": [
+        0.40824830532073975,
+        0.8164966106414795,
+        0.40824830532073975
+      ]
+    },
+    "materials": "canonical-MAT1",
+    "normals": "authored",
+    "requested_camera_distance": 1.2789592742919922,
+    "screen_space_ao_available": true,
+    "screen_space_ao_radius_m": 0.05000000074505806,
+    "screen_space_ao_samples": 12,
+    "screen_space_ao_strength": 0.75,
+    "shadows_available": true,
+    "tangents": "absent-renderer-derived",
+    "texture_coordinates": "absent",
+    "triangle_count": 11968,
+    "vertex_count": 6068,
+    "vertical_tan_half_fov": 0.4142135679721832
+  },
+  "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
+  "schema": "synth.native-10d-preview/v1",
+  "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
+  "source": {
+    "bytes": 192000,
+    "path": "\\\\?\\C:\\github\\eco-intent\\alectura-lathami\\dist\\alectura-lathami.10d",
+    "sha256": "cd36f2368c346d87a96a7b88b4b3a3fc05448b40974dbeacfbfa3ae3106de731"
+  },
+  "textures": {
+    "status": "no HMC supplied; renderer fallback textures may be used"
+  },
+  "views": [
+    {
+      "bytes": 131585,
+      "camera_distance_applied": 1.2789592742919922,
+      "camera_distance_requested": 1.2789592742919922,
+      "camera_pitch": 0.2800000011920929,
+      "camera_target": [
+        0.0,
+        0.33943501114845276,
+        0.04878000169992447
+      ],
+      "camera_yaw": 0.7200000286102295,
+      "file": "three-quarter-view-assumed.png",
+      "height": 2048,
+      "sha256": "1f6448e851a77f0552716f0545fcae33f677a17a79773469a226e2650c38cd74",
+      "width": 2048
+    },
+    {
+      "bytes": 137202,
+      "camera_distance_applied": 1.2789592742919922,
+      "camera_distance_requested": 1.2789592742919922,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        0.0,
+        0.33943501114845276,
+        0.04878000169992447
+      ],
+      "camera_yaw": 1.5707963705062866,
+      "file": "side-view-assumed.png",
+      "height": 2048,
+      "sha256": "553e92798bd6269bc88b3de81a6df92d867e282e887cacefa212275e929a4aab",
+      "width": 2048
+    },
+    {
+      "bytes": 137197,
+      "camera_distance_applied": 1.2789592742919922,
+      "camera_distance_requested": 1.2789592742919922,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        0.0,
+        0.33943501114845276,
+        0.04878000169992447
+      ],
+      "camera_yaw": 0.0,
+      "file": "front-view-assumed.png",
+      "height": 2048,
+      "sha256": "88627213a7088d43ffeeabc706d8905658e02950c65f25ed46faefcd616b80b9",
+      "width": 2048
+    }
+  ],
+  "work_packet": "TW-20",
+  "slug": "alectura-lathami",
+  "inspected_by_generator": false
+}
