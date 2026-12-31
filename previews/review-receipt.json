@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 192000,
-    "path": "\\\\?\\C:\\github\\eco-intent\\alectura-lathami\\dist\\alectura-lathami.10d",
+    "path": "\\/?/<workspace>/eco-intent/alectura-lathami/dist/alectura-lathami.10d",
     "sha256": "cd36f2368c346d87a96a7b88b4b3a3fc05448b40974dbeacfbfa3ae3106de731"
   },
   "textures": {
