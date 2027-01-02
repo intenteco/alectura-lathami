@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1816448,
-    "path": "\\\\?\\C:\\github\\eco-intent\\alectura-lathami\\dist\\alectura-lathami-pbr.10d",
+    "path": "alectura-lathami/dist/alectura-lathami-pbr.10d",
     "sha256": "0de6877a116e5cca3b2a804e15fd7b95afd87381529055780a540f78317aea68"
   },
   "textures": {
     "asset_key": "outputs/alectura-lathami-pbr.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\eco-intent\\alectura-lathami\\dist\\alectura-lathami.hmc",
+    "hmc_path": "alectura-lathami/dist/alectura-lathami.hmc",
     "hmc_sha256": "245dce7044481b7bc8e4f9eae5c004f1ef997dcbc71609b08df1d519364f7512",
     "requested": 0,
     "resident": 0
